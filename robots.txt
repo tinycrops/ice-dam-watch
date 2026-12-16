@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tinycrops.github.io/ice-dam-watch/sitemap.xml
